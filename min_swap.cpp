@@ -6,16 +6,7 @@ using namespace std;
 
 int main(){
     int n,k=0;
-    string s;
-    cin>>n>>s;
-    
-    if(n<2)return 0;
-    //sliging window length
-    for (int i =0;i<n;i++){
-        if(s[i]=='1') k++;
-       
-    }
-
+ 
     //finding number of '1' in first window
      int high=k,max=0,count=0,low=0;
      for (low;low<high;low++){
